@@ -1,0 +1,21 @@
+GitError: 2026-01-29 01:07:08,884 - DEBUG - RUN: git remote add origin git@github.com:2kDarki/cache-cleaner.git (cwd=/data/data/com.termux/files/home/GitHub/cache_cleaner)
+GitError: 2026-01-29 01:07:08,915 - DEBUG - RC=0 stdout='' stderr=''
+
+GitError: 2026-01-29 01:07:08,916 - DEBUG - RUN: git remote -v (cwd=/data/data/com.termux/files/home/GitHub/cache_cleaner)
+GitError: 2026-01-29 01:07:08,927 - DEBUG - RC=0 stdout='origin\tgit@github.com:2kDarki/cache-cleaner.git (fetch)\norigin\tgit@github.com:2kDarki/cache-cleaner.git (push)\n' stderr=''
+
+GitError: 2026-01-29 01:07:12,520 - WARNING - Unhandled git stderr pattern. Showing normalized message.
+
+GitError: 2026-01-29 01:07:12,573 - WARNING - Unhandled git stderr pattern. Showing normalized message.
+
+GitError: 2026-01-29 01:09:31,361 - DEBUG - RUN: git remote add origin git@github.com:2kDarki/cache-cleaner.git (cwd=/data/data/com.termux/files/home/GitHub/cache_cleaner)
+GitError: 2026-01-29 01:09:31,374 - DEBUG - RC=0 stdout='' stderr=''
+
+GitError: 2026-01-29 01:09:31,375 - DEBUG - RUN: git remote -v (cwd=/data/data/com.termux/files/home/GitHub/cache_cleaner)
+GitError: 2026-01-29 01:09:31,389 - DEBUG - RC=0 stdout='origin\tgit@github.com:2kDarki/cache-cleaner.git (fetch)\norigin\tgit@github.com:2kDarki/cache-cleaner.git (push)\n' stderr=''
+
+GitError: 2026-01-29 01:09:34,543 - WARNING - Unhandled git stderr pattern. Showing normalized message.
+
+GitError: 2026-01-29 01:09:34,543 - DEBUG - Truncating stderr for display. Full content logged
+GitError: 2026-01-29 01:09:34,543 - DEBUG - Full stderr:
+git push failed: To github.com:2kDarki/cache-cleaner.git ! [rejected] main -> main (fetch first) error: failed to push some refs to 'github.com:2kDarki/cache-cleaner.git' hint: Updates were rejected because the remote contains work that you do not hint: have locally. This is usually caused by another repository pushing to hint: the same ref. If you want to integrate the remote changes, use hint: 'git pull' before pushing again. hint: See the 'Note about fast-forwards' in 'git push --help' for details.
