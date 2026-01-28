@@ -1,2 +1,2 @@
-cnat
+rich
 tuikit>=0.1.3

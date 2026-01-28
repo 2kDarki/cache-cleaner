@@ -1,22 +1,11 @@
 [project]
-name = "cache-cleaner"
+name = "del-cache"
 version = "1.0.0"
 description = "A terminal tool to clean cache from package managers"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-dependencies = ["rich"]
-
-keywords = [
-  "linter",
-  "formatter",
-  "python",
-  "cli",
-  "ast",
-  "code-quality",
-  "pragmatic",
-  "resilient"
-]
+dependencies = ["rich", "tuikit"]
 
 classifiers = [
   "Development Status :: 4 - Beta",

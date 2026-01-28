@@ -14,12 +14,12 @@ A beautiful terminal tool to clean cache from various package managers with rich
 ## Installation
 
 ```bash
-pip install cache-cleaner
+pip install del-cache
 ```
 
 Or install from source
 ```bash
-git clone <repository-url>
+git clone https://github.com/2kDarki/cache-cleaner
 cd cache-cleaner
 pip install -e .
 ```
@@ -28,62 +28,19 @@ pip install -e .
 
 ```bash
 # Clean all caches
-cache-clean
+clean
 
 # Preview what would be cleaned
-cache-clean --dry-run
+clean --dry-run
 
 # Show detailed output
-cache-clean --verbose
+clean --verbose
 
 # Clean system caches (requires sudo)
-cache-clean --force
+clean --force
 
 # Show help
-cache-clean --help
-```
-
-## Example output
-
-### Normal Mode
-
-```bash
-$ cache-clean
-✔ cleaned pip cache
-✔ cleaned npm cache
-✖ clean yarn cache (yarn not installed)
-✔ cleaned cargo cache
-✖ clean gem (No gem cache found)
-⠼ cleaning composer cache
-○ clean apt cache
-○ clean brew cache 
-○ clean go cache
-```
-
-### Verbose Mode
-
-```bash
-$ cache-clean --verbose
-✔ pip - Cleaned 245.6MB
-  Cache location: /Users/username/Library/Caches/pip
-  Cache size: 245.6MB
-  deleted path/to/file
-  deleted path/to/file
-  ...
-✔ npm - Cleaned 128.3MB
-  Cache location: /Users/username/.npm
-  Cache size: 128.3MB
-  deleted path/to/file
-  deleted path/to/file
-  ...
-✖ yarn - yarn not installed
-⠼ cargo - Cleaned 1.2GB
-  Cache location: /Users/username/.cargo/registry
-  Cache size: 1.2GB
-  deleted path/to/file
-  ...
-  deleting path/to/file
+clean --help
 ```
 
 ## [Licence](LICENCE)
-
